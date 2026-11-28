@@ -1,0 +1,53 @@
+{
+  "name": "posse-syndicate",
+  "version": "1.0.0",
+  "description": "Zero-dependency POSSE syndication CLI & library for Markdown blogs. Publishes idempotently to DEV.to (with canonical URL), Bluesky (with AT Protocol byte-offset facets), and Mastodon.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ed Stuurman",
+    "url": "https://www.stuurman.com"
+  },
+  "homepage": "https://github.com/edstuurman/posse-syndicate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edstuurman/posse-syndicate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edstuurman/posse-syndicate/issues"
+  },
+  "keywords": [
+    "posse",
+    "syndication",
+    "indieweb",
+    "devto",
+    "bluesky",
+    "atproto",
+    "mastodon",
+    "fediverse",
+    "markdown",
+    "cli",
+    "zero-dependency"
+  ],
+  "bin": {
+    "posse-syndicate": "./bin/posse-syndicate.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
