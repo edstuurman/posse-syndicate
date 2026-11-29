@@ -30,7 +30,7 @@
     "zero-dependency"
   ],
   "bin": {
-    "posse-syndicate": "./bin/posse-syndicate.mjs"
+    "posse-syndicate": "bin/posse-syndicate.mjs"
   },
   "exports": {
     ".": {
